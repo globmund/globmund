@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0d0e11;
+    background-image: 
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.03) 0%, transparent 70%),
+        radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 0),
+        radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0);
+    background-size: 100% 100%, 4px 4px, 4px 4px;
+    background-position: 0 0, 0 0, 2px 2px;
+}
